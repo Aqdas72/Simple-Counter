@@ -3,7 +3,7 @@
 A simple Increment/Decrement Counter built using **HTML, CSS, and JavaScript**.  
 This is one of my early projects as I practice front-end web development fundamentals!
 
-![alt text](image-1.png)
+![alt text](screenshot.png)
 
 ## 📖 About the Project
 
