@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="obox">
+        <div class="ibox">
+            <div class="counter">
+                <p id="count">0</p>
+            </div>
+            <div class="idc">
+            <button class="inc" onclick="inc()">Increment</button>
+            <button class="dec" onclick="dec()">Decrement</button>
+            </div>
+            <div class="pe">
+                <p>Click on Increment: <span id="inccount">0</span></p>
+                <p>Click on Decrement: <span id="deccount">0</span></p>
+            </div>
+
+
+        </div>
+    </div>
+    <script>
+        let c=0,ci=0,cd=0;
+        const count=document.getElementById('count');
+        const inccount=document.getElementById('inccount');
+        const deccount=document.getElementById('deccount');
+        function inc(){
+            c++;
+            ci= (ci>=10)?0 : ci+1;
+            update();
+        }
+        function dec(){
+            c=(c>0)?c-1:0;
+            cd=(cd>=10)?0:cd+1;
+            update();
+        }
+        function update(){
+            count.textContent=c;
+            inccount.textContent=ci;
+            deccount.textContent=cd;
+        }
+
+    </script>
+    
+</body>
+</html>
